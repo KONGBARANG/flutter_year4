@@ -15,7 +15,7 @@ class CounterScreen extends ConsumerWidget {
       body: Center(
         child: Text(
           '$count',
-          style: const TextStyle(fontSize: 48),
+          style: const TextStyle(fontSize: 100),
         ),
       ),
       floatingActionButton: FloatingActionButton(

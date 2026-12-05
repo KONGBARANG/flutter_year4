@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "170492809486",
+    "project_id": "barang-new",
+    "storage_bucket": "barang-new.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170492809486:android:a12c2ade1cd1a80374875f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_year4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUpqtIlMvCAd4JdPqyTF1L1aFjpgvZ5WE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
